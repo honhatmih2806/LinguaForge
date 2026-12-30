@@ -1,0 +1,35 @@
+# Local environments and generated files
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/dist/
+**/test-results/
+**/playwright-report/
+*.pyc
+*.tsbuildinfo
+*.log
+*.db
+*.db-*
+*.sqlite*
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/tools/
+
+# Runtime storage and Windows junctions: keep only reproducible configuration/seed
+/linguaforge/data/*
+!/linguaforge/data/seed.csv
+!/linguaforge/data/minna-page-map.json
+/linguaforge/frontend/public/kanji/
+
+# Raw libraries, personal textbooks, archives, histories and exports stay local
+/dataset/*
+!/dataset/README.md
+!/dataset/templates/
+!/dataset/reading/
+!/dataset/seeds/
+!/dataset/mappings/
+/LINGUAFORGE_DEMO.html

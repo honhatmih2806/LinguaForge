@@ -1,0 +1,426 @@
+0|Clear learning paths. Transparent sources.
+1|Minna for N5–N4. Open JLPT reference data for N3–N1. Your progress stays on your device.
+2|Getting started
+3|Choose N5, N4, N3, N2 or N1 at the top. Courses organizes vocabulary, flashcards, grammar, kanji, listening, books and practice tests. Search Library by Japanese, reading or English; use VI beside an English meaning for an offline Vietnamese translation.
+4|Mixed practice prioritizes due cards, then adds up to 10 new items per UTC day. FSRS tracks Japanese → English, English → Japanese and reading separately, with a target retention of 0.9. New items pause when at least 30 cards are due. Incorrect exercise answers return once at the end of the session.
+5|Keyboard shortcuts
+6|flips a flashcard.
+7|Easy. Shortcuts pause while typing. Enter respects IME composition.
+8|Books & Workbooks
+9|Import every page of your PDF/PPT/PPTX files. Use the original page image to check OCR text, search and corrections. Save answers and self-assess by page. Only structured questions with checked answer keys are graded automatically; missing book answers are never invented.
+10|Import local audio or ZIP files and assign a level, lesson or book. Change speed, repeat A–B sections, save transcripts and practice dictation. Without a transcript, answers are saved without automatic grading. Sample listening uses an installed local Japanese voice when available.
+11|Practice Tests
+12|Practice tests are generated from attributed open data; they are not official JLPT papers or complete Minna content. Tests have a timer, browser drafts, grading and explanations after submission. Time continues while you leave the page. Scores are not converted to the JLPT scale.
+13|Backups
+14|Back up progress creates a consistent SQLite copy. Audio, OCR caches and original books live outside SQLite: also back up data/media, data/imports and your source files. To restore, stop the app, keep a backup, then replace data/app.db. This is a single-user local server without accounts or cloud sync.
+15|Data & licenses
+16|JLPT levels are reference classifications from the source datasets, not official JLPT vocabulary or grammar lists. OpenJLPT and Minna are separate sources; open data is not a complete copy of the textbooks.
+17|View original license
+18|English–Vietnamese dictionary attribution
+19|Dictionary data: thichhoc.com English–Vietnamese Dictionary (thichhoc-dict), licensed under CC BY-SA 4.0.
+20|Data sources
+21|. Original sources: WordNet 3.1 (Princeton), CMUdict (CMU), and Wiktionary. Storage structure was adapted; definitions are retained. Derived data remains under CC BY-SA 4.0. Full attribution is available through the source license links above.
+22|This is a word and phrase dictionary, not a full-sentence translation model. Missing phrases may show a word-by-word glossary. Some source definitions have not been fully reviewed; save your own contextual meaning when needed.
+23|, copyright Ulrich Apel and contributors, CC BY-SA 3.0. Original SVG copyright notices are retained. Animation changes presentation, not stroke paths.
+24|KanjiVG license
+25|. The writing area is for practice and does not recognize or grade handwriting.
+26|Technology
+27|React · TypeScript · Vite · Tailwind · FastAPI · SQLite · py-fsrs · SudachiPy · Tesseract. Installed content works offline; external resource links require Internet access.
+28|Foundations
+29|Upper beginner
+30|Intermediate
+31|Upper intermediate
+32|Advanced
+33|Web Resources
+34|Reading & Cloze
+35|My Words
+36|Test
+37|Textbook
+38|Vocabulary
+39|Grammar
+40|Kanji
+41|Workbook
+42|Exam
+43|All book pages have been imported. You can open the document now.
+44|This document is already in your library.
+45|BOOKS & WORKBOOKS ·
+46|From the page to your practice.
+47|Your complete documents, organized by level and content type.
+48|Import your textbook or exam paper
+49|PDF, PPTX, PPT · up to 150 MB. Scanned pages remain fully viewable; OCR helps search and edit text.
+50|Import document category
+51|Importing…
+52|Import file
+53|Import book
+54|All
+55|Search books
+56|Book or document title…
+57|Lesson
+58|pages with text ·
+59|pages answered
+60|Open & practice
+61|Download
+62|No books match this selection.
+63|JLPT vocabulary and grammar are still available in Courses. Import your book above to access its full pages and exercises.
+64|This library uses only files you provide. Check OCR text against the original page; download older PowerPoint files to see their full layout and illustrations.
+65|Page text and reviewed classification saved.
+66|Back to books
+67|OCR started. Use Refresh OCR results to load new text.
+68|Run page OCR
+69|Original file
+70|Opening document…
+71|Previous page
+72|Select page
+73|Book section filter
+74|All page types
+75|Detected exercises
+76|Detected answer keys
+77|Reference
+78|Book lesson filter
+79|All lessons
+80|Search within book
+81|Search recognized text…
+82|· Lesson
+83|No matches in the current text layer. You can still open any page by its number.
+84|of
+85|document
+86|Open full-size image in a new tab ↗
+87|Your answers
+88|Saved
+89|Unsaved
+90|Answer the page here. Compare with your book's answer key, then self-assess; the app does not infer missing answers from OCR images.
+91|Answers / notes
+92|1. …&#10;2. …&#10;Notes for your next review…
+93|Self-assessment
+94|Assess this page
+95|Not rated
+96|Try again
+97|Hard
+98|Good
+99|Easy
+100|Saving…
+101|Save answers
+102|Hide recognized text
+103|View / edit text and page classification
+104|Text layer:
+105|embedded text
+106|unavailable
+107|OCR confidence
+108|/100 · not a guarantee of accuracy.
+109|Page text
+110|Lesson number
+111|Category
+112|Answer key
+113|Mark reviewed & save text
+114|Refresh OCR results
+115|Words, readings, English meanings and Vietnamese lookup.
+116|items
+117|FSRS review by level and learning direction.
+118|study items
+119|Patterns, formation, examples and notes.
+120|patterns
+121|On/kun readings, meanings, stroke animation and writing practice.
+122|characters
+123|Lesson audio, dictation and your transcripts.
+124|imported files
+125|Book exercises
+126|Open book pages, complete exercises and save your answers.
+127|Practice & Mock Tests
+128|Timed practice with explanations after submission.
+129|practice tests
+130|A place for every part of learning.
+131|Choose your level, then the skill you want to practice today.
+132|Minna + open JLPT data
+133|Open JLPT reference data
+134|Open
+135|Minna 1 · lessons 1–25
+136|Minna 2 · lessons 26–50
+137|Lesson vocabulary from Abdullah Gazi's community list (CC BY-NC 4.0), for personal noncommercial study. Exercises appear when you supply the relevant files.
+138|Lesson links were recognized from your documents; this is not a fully reviewed vocabulary inventory. Check against the book.
+139|words ·
+140|grammar points ·
+141|View words
+142|Review cards
+143|Exercises ↗
+144|No data has been recognized for this lesson yet.
+145|Know your sources
+146|OpenJLPT is a reference list, not a transcription of Minna. The book library contains only files you provide. Import missing books or papers in Books & Workbooks.
+147|English–Vietnamese entries
+148|imported pages / slides
+149|OCR pending:
+150|image pages
+151|Your meaning has been saved locally.
+152|Added to your personal flashcards. Open My Words to review.
+153|Check requested; your current meaning is unchanged.
+154|Vietnamese meaning
+155|DICTIONARY
+156|JAPANESE
+157|–VIETNAMESE
+158|Close translation
+159|Looking up locally…
+160|No match found. You can save your own meaning below.
+161|No complete phrase match. This is a word-by-word glossary, not a full translation.
+162|English meaning:
+163|Your meaning
+164|Automatically checked; please still verify the result.
+165|Your saved meaning needs review.
+166|Saved locally.
+167|Suggestion:
+168|Already in flashcards
+169|Add to flashcards
+170|Check again via API
+171|Save your own Vietnamese meaning
+172|Adjust for context
+173|Your Vietnamese meaning
+174|Context
+175|Meaning context
+176|Save meaning
+177|View in Library →
+178|Your meanings take priority and do not overwrite the source dictionary. Words, meanings and context are sent for checking only when the backend is configured.
+179|This question bank has already been imported.
+180|Imported
+181|draft questions. Review them in Create, then publish the test.
+182|Test published.
+183|PRACTICE TESTS ·
+184|Test yourself. Understand what comes next.
+185|Timed practice with scores and explanations after submission.
+186|Import JSON question bank
+187|Download sample file
+188|Import question bank
+189|Test status
+190|Published tests
+191|Draft tests awaiting review
+192|questions
+193|minutes
+194|Start test
+195|Publish reviewed questions
+196|No tests for this level yet.
+197|You can still work through imported exam files in Books & Workbooks.
+198|Official samples & book exercises
+199|The tests above are generated from open data, not official JLPT papers, and have no JLPT score conversion. For official samples or complete book exercises, import a permitted PDF in Books & Workbooks and save your answers by page.
+200|Official JLPT sample questions
+201|COMPLETED
+202|Practice score, not an official JLPT score.
+203|Back to tests
+204|Question
+205|Correct
+206|Review needed
+207|Save draft & leave
+208|Opening test…
+209|Answers and explanations appear after submission. The timer continues while you leave the page.
+210|Questions
+211|questions answered
+212|Grading…
+213|Submit test
+214|Saved answer:
+215|Matched pairs
+216|← Previous question
+217|Next question →
+218|BEFORE YOU START ·
+219|Flashcard settings
+220|Word count
+221|Flashcard word count
+222|Time
+223|Flashcard time
+224|Unlimited
+225|seconds per card
+226|5 minutes total
+227|10 minutes total
+228|Direction
+229|Flashcard direction
+230|Japanese → English
+231|English → Japanese
+232|Mixed directions
+233|Source
+234|Flashcard session source
+235|Due cards
+236|New words
+237|Previously incorrect
+238|Topic
+239|Flashcard topic
+240|Choose a topic
+241|If fewer words match, use those available and show a notice. A card timeout only reveals the answer; you rate it yourself. Timers pause during dictionary lookup.
+242|Start flashcards
+243|Go back
+244|All sources
+245|Your imports / starter set
+246|Minna lesson
+247|Use VI beside an English meaning for Vietnamese lookup
+248|Details
+249|Awaiting review
+250|← Previous
+251|FORMATION
+252|EXAMPLES
+253|PATTERN
+254|VIETNAMESE MEANING & NOTES · LESSON
+255|Show explanation / original notes
+256|· Check against the source
+257|Minna 1 · dialogues & questions
+258|Official 3A audio page; check your book edition.
+259|Minna 2 · dialogues & questions
+260|The official page offers individual files or an MP3 package.
+261|Supplementary audio; use the corresponding exercise book.
+262|JLPT · official samples & audio
+263|Download permitted files, then import them here.
+264|files; skipped
+265|duplicates.
+266|Scanned:
+267|new files,
+268|Listen a little. Understand a little more.
+269|Keep lesson audio locally and practice dictation with your own transcripts.
+270|Audio lesson
+271|For example: 26
+272|Link to book
+273|Audio book link
+274|No linked book
+275|Processing…
+276|Import audio / ZIP
+277|Scan audio folder
+278|Import audio
+279|You can place files in
+280|, then select Scan. MP3, WAV, M4A, OGG, FLAC, AAC, OPUS; ZIP up to 250 MB. A name such as
+281|helps detect the lesson.
+282|Imported audio
+283|· transcript available
+284|No audio matches this selection. Download a permitted file from a source below, then import it here.
+285|Choose a file to listen.
+286|Adjust speed, loop a segment and check your dictation locally.
+287|Audio sources for manual download
+288|Match the edition and audio scope. Complete vocabulary or sentence packages may require purchase or support streaming only.
+289|Transcript saved for this file.
+290|Speed
+291|Repeat A–B
+292|Your transcription
+293|Dictation answer
+294|Listen, then type the Japanese sentence…
+295|Check dictation
+296|Dictation saved. This file has no transcript for grading yet.
+297|Matches the saved transcript.
+298|Not quite the transcript. Listen again and compare.
+299|Hide transcript editor
+300|Add / edit file transcript
+301|Original transcript you provide
+302|Save transcript
+303|Added
+304|items, linked
+305|existing items;
+306|draft cards awaiting review.
+307|Import AI Markdown data
+308|data_YYYY-MM-DD_bai26-27_v1.md · UTF-8 · up to 5 MB / 500 items. Use the sample's single JSON block for vocabulary, grammar and image references.
+309|Download AI Markdown sample
+310|Checking…
+311|Choose .md & preview
+312|Import Markdown data
+313|This batch has already been imported.
+314|items:
+315|new,
+316|existing.
+317|Type
+318|Japanese
+319|Vietnamese meaning
+320|Import data & create draft cards
+321|PERSONAL DICTIONARY
+322|Your saved meanings, personal flashcards and FSRS schedule. Separate from the source dictionary.
+323|Word to look up
+324|Your word to look up
+325|Language
+326|Your word language
+327|Japanese
+328|Look up / save meaning
+329|Export personal meanings CSV
+330|Review due personal cards
+331|Practice all personal cards
+332|cards
+333|Close session
+334|Reveal personal card
+335|All done.
+336|No matching cards yet.
+337|Your personal review schedule has been saved.
+338|Automatically checked
+339|Needs review
+340|Click a word or VI while studying, then save your own meaning to get started.
+341|READING & CLOZE ·
+342|Read to understand. Fill in to remember.
+343|Click words for in-place lookup. Submit before viewing translations and explanations.
+344|reading questions
+345|· Cloze available
+346|No reading lessons at this level yet. Add a JSON file to dataset/reading or choose N5 for the sample.
+347|← Reading list
+348|Reading
+349|Cloze
+350|Choose a blank, then a word, or type directly. Words can be reused.
+351|Submit & view results
+352|correct
+353|English translation:
+354|Vietnamese translation:
+355|Exams by year
+356|Textbooks
+357|Refreshing links from public collection pages.
+358|LEARNING RESOURCES · N5 → N1
+359|One place to find and keep track.
+360|Links from Tiếng Nhật Đơn Giản, your notes and locally imported files.
+361|Reference links and your local library
+362|These entries link to the source website. Exam papers, solutions, textbooks and audio have not been copied into the app. Attach your local files to study them in your library.
+363|Refreshing…
+364|Refresh links
+365|indexed links
+366|saved
+367|completed
+368|Article content is not downloaded
+369|Search resources
+370|Search Mimikara, exam year, lesson or URL keywords…
+371|Resource level
+372|All levels
+373|Resource textbook
+374|All textbooks
+375|Exam year
+376|All years
+377|Resource progress
+378|All progress
+379|Not started
+380|Learning
+381|Completed
+382|Saved only
+383|matching resources
+384|Source: tiengnhatdongian.com
+385|Unsave resource
+386|Save resource
+387|✓ Completed
+388|Open source page
+389|Notes & files
+390|No matching resources.
+391|Try All levels, remove filters or refresh the link index.
+392|Notes and progress saved.
+393|File attached to the resource.
+394|Local file imported and attached.
+395|Resource notes
+396|· Web reference
+397|Close resource
+398|Opening…
+399|Study on the source website
+400|Progress
+401|Set resource progress
+402|Your notes
+403|Review topics, completed exercises, your score…
+404|Save notes
+405|Local study files
+406|Attach an imported book, exam or audio file for quick access in the app.
+407|Book/exam
+408|Choose imported file
+409|Choose imported file…
+410|Books & exams
+411|Attach file
+412|Import & attach local file
+413|Resource file
+414|Completed
+415|cards. Self-rated:
+416|remembered,
+417|to review. Unfinished cards are not counted as incorrect.
+418|Flashcard timer
+419|Paused for dictionary lookup
+420|Card time:
+421|Session time:
+422|Translate meaning into Vietnamese
+423|Translate
+424|into Vietnamese
+425|Look up

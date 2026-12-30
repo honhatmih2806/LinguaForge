@@ -1,0 +1,121 @@
+{
+  "captured_at": "2026-12-30T22:44:17.179956+07:00",
+  "database": "linguaforge/data/app.db",
+  "scope": "Aggregate content counts only; not a dataset export or backup.",
+  "counts": {
+    "items": 16256,
+    "sentences": 21516,
+    "kanji_info": 2395,
+    "grammar_details": 1600,
+    "questions": 56146,
+    "documents": 26,
+    "document_pages": 1464,
+    "audio_tracks": 0,
+    "exam_sets": 15,
+    "exam_set_questions": 450,
+    "dictionary_entries": 155139,
+    "dictionary_forms": 144043,
+    "web_resources": 1168,
+    "markdown_batches": 1,
+    "data_sources": 12
+  },
+  "items_by_level_type": [
+    {
+      "level": "N1",
+      "type": "grammar",
+      "count": 425
+    },
+    {
+      "level": "N1",
+      "type": "kanji",
+      "count": 1347
+    },
+    {
+      "level": "N1",
+      "type": "vocab",
+      "count": 3800
+    },
+    {
+      "level": "N2",
+      "type": "grammar",
+      "count": 290
+    },
+    {
+      "level": "N2",
+      "type": "kanji",
+      "count": 398
+    },
+    {
+      "level": "N2",
+      "type": "vocab",
+      "count": 1979
+    },
+    {
+      "level": "N3",
+      "type": "grammar",
+      "count": 230
+    },
+    {
+      "level": "N3",
+      "type": "kanji",
+      "count": 387
+    },
+    {
+      "level": "N3",
+      "type": "vocab",
+      "count": 1878
+    },
+    {
+      "level": "N4",
+      "type": "grammar",
+      "count": 329
+    },
+    {
+      "level": "N4",
+      "type": "kanji",
+      "count": 169
+    },
+    {
+      "level": "N4",
+      "type": "vocab",
+      "count": 2740
+    },
+    {
+      "level": "N5",
+      "type": "grammar",
+      "count": 334
+    },
+    {
+      "level": "N5",
+      "type": "kanji",
+      "count": 94
+    },
+    {
+      "level": "N5",
+      "type": "vocab",
+      "count": 1856
+    }
+  ],
+  "questions_by_status": [
+    {
+      "status": "approved",
+      "count": 55976
+    },
+    {
+      "status": "draft",
+      "count": 170
+    }
+  ],
+  "local_api": {
+    "health": {
+      "status": "ok",
+      "app": "linguaforge",
+      "version": "2.0"
+    },
+    "dictionary/config": {
+      "provider": "none",
+      "configured": false,
+      "model": "claude-haiku-5-5"
+    }
+  }
+}

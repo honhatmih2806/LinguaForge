@@ -1,0 +1,14 @@
+{
+  "standalone_html": true,
+  "offline": true,
+  "screenshots_embedded": 17,
+  "interactive_flashcard": true,
+  "interactive_quiz": true,
+  "feature_search": true,
+  "gallery_filters": true,
+  "image_zoom": true,
+  "mobile_375px": true,
+  "print_layout": true,
+  "page_errors": [],
+  "external_requests": []
+}

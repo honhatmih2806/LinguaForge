@@ -1,0 +1,126 @@
+{
+  "base": "http://127.0.0.1:8012",
+  "isolated_database": true,
+  "screenshots": [
+    {
+      "id": "01-dashboard",
+      "title": "Không gian học hôm nay",
+      "section": "learn",
+      "caption": "Màn hình tổng quan: cấp độ, nội dung đến hạn, lựa chọn dạng luyện và điểm bắt đầu buổi học.",
+      "file": "01-dashboard.png"
+    },
+    {
+      "id": "02-courses",
+      "title": "Lộ trình và các ngăn kỹ năng",
+      "section": "learn",
+      "caption": "N5–N4 theo bài Minna; N3–N1 theo dữ liệu mở JLPT. Các nhánh mở đúng loại nội dung và cấp độ.",
+      "file": "02-courses.png"
+    },
+    {
+      "id": "03-library",
+      "title": "Thư viện có nguồn và bộ lọc",
+      "section": "learn",
+      "caption": "Tìm theo từ Nhật, cách đọc hoặc nghĩa Anh; lọc từ vựng, hán tự, ngữ pháp, nguồn và bài.",
+      "file": "03-library.png"
+    },
+    {
+      "id": "04-vietnamese",
+      "title": "Tra nghĩa Việt ngay cạnh nghĩa Anh",
+      "section": "learn",
+      "caption": "Nút VI mở nghĩa offline và cho lưu nghĩa theo ngữ cảnh. Từ/cụm thiếu nghĩa nguyên cụm được phân biệt với bảng từ vựng.",
+      "file": "04-vietnamese.png"
+    },
+    {
+      "id": "05-kanji",
+      "title": "Đọc và luyện nét chữ Nhật",
+      "section": "learn",
+      "caption": "Chi tiết hán tự: cách đọc, nghĩa, thứ tự nét KanjiVG và vùng luyện viết. Chưa có nhận diện chữ viết tay.",
+      "file": "05-kanji.png"
+    },
+    {
+      "id": "06-flashcard-front",
+      "title": "Flashcard: nhớ trước, mở sau",
+      "section": "learn",
+      "caption": "Câu hỏi xuất hiện trước; Space lật thẻ. Nội dung và chiều học được chọn trong buổi học.",
+      "file": "06-flashcard-front.png"
+    },
+    {
+      "id": "07-flashcard-back",
+      "title": "Flashcard: đánh giá và hẹn ôn lại",
+      "section": "learn",
+      "caption": "Again / Hard / Good / Easy gửi kết quả tới FSRS. Bản chụp dùng DB demo riêng, không ghi lịch ôn thật.",
+      "file": "07-flashcard-back.png"
+    },
+    {
+      "id": "08-mcq",
+      "title": "Luyện tập có phản hồi",
+      "section": "learn",
+      "caption": "Các dạng bài: trắc nghiệm, gõ đáp án, điền ô, nối cặp, sắp xếp câu và nghe chép. Câu mẫu do hệ thống tạo, không phải toàn bộ bài trong sách.",
+      "file": "08-mcq.png"
+    },
+    {
+      "id": "09-books",
+      "title": "Sách gốc, OCR và bài làm theo trang",
+      "section": "documents",
+      "caption": "Trang từ PDF người dùng cung cấp; có ảnh gốc để đối chiếu, chữ OCR, ô bài làm và tự đánh giá. Không tự đoán đáp án sách.",
+      "file": "09-books.png"
+    },
+    {
+      "id": "10-listening",
+      "title": "Nghe, lặp đoạn và chép câu",
+      "section": "documents",
+      "caption": "Player được minh họa bằng WAV im lặng tự tạo và transcript mẫu. Kho thật chưa có audio giáo trình. Có đổi tốc độ, A–B, nạp MP3/ZIP và lưu bài chép.",
+      "file": "10-listening.png"
+    },
+    {
+      "id": "11-resources",
+      "title": "Tra cứu tài nguyên và đề theo năm",
+      "section": "documents",
+      "caption": "Chỉ mục liên kết từ Tiếng Nhật Đơn Giản: lọc cấp độ, giáo trình, năm, loại nội dung; không chứa bản chép đề, lời giải, sách hoặc audio từ website.",
+      "file": "11-resources.png"
+    },
+    {
+      "id": "12-resource-notes",
+      "title": "Ghi chú và gắn file cá nhân",
+      "section": "documents",
+      "caption": "Mỗi liên kết có bookmark, trạng thái, ghi chú và file local gắn kèm. Nội dung đang nhập ở đây là dữ liệu minh họa.",
+      "file": "12-resource-notes.png"
+    },
+    {
+      "id": "13-exam-library",
+      "title": "Bộ đề luyện có cấu trúc",
+      "section": "exams",
+      "caption": "15 đề tạo từ dữ liệu mở: ba đề cho mỗi cấp N5–N1, 30 câu/đề. Không phải đề JLPT chính thức và không quy đổi thành điểm JLPT.",
+      "file": "13-exam-library.png"
+    },
+    {
+      "id": "14-exam-runner",
+      "title": "Làm đề có thời gian và lưu nháp",
+      "section": "exams",
+      "caption": "Đồng hồ, danh sách câu và chọn lại đáp án. Lưu nháp trên trình duyệt; đáp án/giải thích chỉ mở sau khi nộp.",
+      "file": "14-exam-runner.png"
+    },
+    {
+      "id": "15-create",
+      "title": "Quy trình nạp, sinh nháp và duyệt",
+      "section": "manage",
+      "caption": "CSV tạo mục học; câu hỏi sinh vào nháp để xem, sửa, duyệt hoặc loại. Ngân hàng JSON hỗ trợ đề có cấu trúc. Ảnh có một câu nháp riêng cho demo.",
+      "file": "15-create.png"
+    },
+    {
+      "id": "16-progress",
+      "title": "Tiến độ và điểm cần ôn",
+      "section": "manage",
+      "caption": "Thống kê lịch học, hoạt động và kết quả. Ba lượt Good trong DB demo minh họa cập nhật; dữ liệu học thật của bạn được giữ riêng.",
+      "file": "16-progress.png"
+    },
+    {
+      "id": "17-mobile",
+      "title": "Giao diện trên màn hình nhỏ",
+      "section": "manage",
+      "caption": "Menu gọn, chọn cấp độ và các thao tác học dùng được ở màn hình nhỏ. Bản hiện tại chạy trên máy cá nhân qua trình duyệt.",
+      "file": "17-mobile.png"
+    }
+  ],
+  "page_errors": []
+}

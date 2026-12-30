@@ -1,0 +1,27 @@
+import {ArrowRight,BookOpen,BookText,ClipboardList,Headphones,Layers,LibraryBig} from 'lucide-react'
+import type {Catalog} from './api'
+import {JLPT_LEVELS,levelNames} from './api'
+import {useData} from './hooks'
+
+export type CourseChoice={level:string;page:string;type?:string;kind?:string;source?:string;lesson?:string}
+export default function Courses({level,setLevel,choose}:{level:string;setLevel:(s:string)=>void;choose:(choice:CourseChoice)=>void}) {
+  const {data,error}=useData<Catalog>('/catalog')
+  const {data:curriculum}=useData<{source:string;lessons:{lesson:string;vocabulary:number;grammar?:number;pages:number}[]}>(`/curriculum?level=${level}`)
+  const current=data?.levels.find(l=>l.level===level)
+  const branches=[
+    {name:"Vocabulary",description:"Words, readings, English meanings and Vietnamese lookup.",Icon:BookText,type:'vocab',page:'library',count:current?.items.vocab||0,unit:"items"},
+    {name:'Flashcards',description:"FSRS review by level and learning direction.",Icon:Layers,type:'',page:'study',count:Object.values(current?.items||{}).reduce((a,b)=>a+b,0),unit:"study items"},
+    {name:"Grammar",description:"Patterns, formation, examples and notes.",Icon:BookOpen,type:'grammar',page:'library',count:current?.items.grammar||0,unit:"patterns"},
+    {name:"Kanji",description:"On/kun readings, meanings, stroke animation and writing practice.",Icon:LibraryBig,type:'kanji',page:'library',count:current?.items.kanji||0,unit:"characters"},
+    {name:'Listening',description:"Lesson audio, dictation and your transcripts.",Icon:Headphones,page:'listening',count:current?.audio||0,unit:"imported files"},
+    {name:"Book exercises",description:"Open book pages, complete exercises and save your answers.",Icon:BookText,page:'books',count:current?.documents||0,unit:"document"},
+    {name:"Practice & Mock Tests",description:"Timed practice with explanations after submission.",Icon:ClipboardList,page:'exams',count:current?.exams||0,unit:"practice tests"},
+  ]
+  return <><div className="page-heading"><div><span className="eyebrow">MINNA N5–N4 · JLPT N3–N1</span><h1>A place for every part of learning.</h1><p>Choose your level, then the skill you want to practice today.</p></div></div>
+    <div className="level-cards">{JLPT_LEVELS.map(l=><button key={l} className={`panel level-card ${l===level?'selected':''}`} onClick={()=>setLevel(l)}><span>{l}</span><strong>{levelNames[l]}</strong><small>{['N5','N4'].includes(l)?"Minna + open JLPT data":"Open JLPT reference data"}</small></button>)}</div>
+    {error&&<p className="error">{error}</p>}
+    <div className="branch-grid">{branches.map(({name,description,Icon,type,page,count,unit})=><button className="panel branch-card" key={name} onClick={()=>choose({level,page,type,kind:page==='study'?'flashcard':undefined})}><div className="row between"><span className="branch-icon"><Icon size={23}/></span><span className="small muted">{data?count.toLocaleString():'…'} {unit}</span></div><h2>{name}</h2><p>{description}</p><span className="text-button">Open {level} <ArrowRight size={16}/></span></button>)}</div>
+    {['N5','N4'].includes(level)&&<section className="minna-curriculum"><div className="section-heading"><div><span className="eyebrow">MINNA NO NIHONGO</span><h2>{level==='N5'?"Minna 1 · lessons 1–25":"Minna 2 · lessons 26–50"}</h2></div></div><p className="small muted">{level==='N5'?"Lesson vocabulary from Abdullah Gazi's community list (CC BY-NC 4.0), for personal noncommercial study. Exercises appear when you supply the relevant files.":"Lesson links were recognized from your documents; this is not a fully reviewed vocabulary inventory. Check against the book."}</p><div className="minna-lesson-grid">{curriculum?.lessons.map(l=><article className="panel minna-lesson" key={l.lesson}><div className="row between"><h3>Lesson {l.lesson}</h3><span className="tag">{level}</span></div><p className="small muted">{l.vocabulary} words · {l.grammar||0} grammar points · {l.pages} trang / slide</p><div className="row wrap"><button className="text-button small" disabled={!l.vocabulary} onClick={()=>choose({level,page:'library',type:'vocab',source:curriculum.source,lesson:l.lesson})}>View words</button><button className="text-button small" disabled={!l.vocabulary} onClick={()=>choose({level,page:'study',type:'vocab',kind:'flashcard',source:curriculum.source,lesson:l.lesson})}>Review cards</button><button className="text-button small" disabled={!l.grammar} onClick={()=>choose({level,page:'library',type:'grammar',source:curriculum.source,lesson:l.lesson})}>Grammar</button><button className="text-button small" disabled={!l.pages} onClick={()=>choose({level,page:'books',lesson:l.lesson})}>Exercises ↗</button></div>{!l.vocabulary&&!l.pages&&<span className="small muted">No data has been recognized for this lesson yet.</span>}</article>)}</div></section>}
+    <section className="panel course-source-note"><h2>Know your sources</h2><p className="small muted">OpenJLPT is a reference list, not a transcription of Minna. The book library contains only files you provide. Import missing books or papers in Books &amp; Workbooks.</p><div className="row wrap"><span className="tag">{data?.dictionary_entries.toLocaleString()||'…'} English–Vietnamese entries</span><span className="tag">{data?.book_pages.toLocaleString()||0} imported pages / slides</span>{!!data?.image_pages_pending&&<span className="tag">OCR pending: {data.image_pages_pending} image pages</span>}</div></section>
+  </>
+}

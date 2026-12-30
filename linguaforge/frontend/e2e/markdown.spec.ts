@@ -1,0 +1,16 @@
+import {test,expect} from '@playwright/test'
+test('AI Markdown previews before importing and only generates drafts',async({page,request})=>{
+  const response=await request.get('/markdown/template')
+  expect(response.ok()).toBeTruthy()
+  await page.goto('/')
+  await page.getByRole('combobox',{name:'JLPT level'}).selectOption('N4')
+  await page.locator('.sidebar').getByRole('button',{name:/^Create/}).click()
+  await page.getByLabel("Import Markdown data").setInputFiles({name:'data_2026-12-30_bai26-27_v1.md',mimeType:'text/markdown',buffer:await response.body()})
+  await expect(page.getByRole('button',{name:"Import data & create draft cards"})).toBeVisible()
+  await expect(page.getByText('Tôi nghĩ rằng ...',{exact:true})).toBeVisible()
+  await page.getByRole('button',{name:"Import data & create draft cards"}).click()
+  await expect(page.getByRole('status')).toContainText('draft cards awaiting review')
+  await expect(page.locator('.review-list').getByText('Nghĩa Việt (AI, cần đối chiếu): Tôi nghĩ rằng ...',{exact:false}).first()).toBeVisible()
+  await page.getByLabel("Import Markdown data").setInputFiles({name:'data_2026-12-30_bai26-27_v1.md',mimeType:'text/markdown',buffer:await response.body()})
+  await expect(page.getByText("This batch has already been imported.")).toBeVisible()
+})

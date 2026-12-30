@@ -1,0 +1,17 @@
+{
+  "id": "r001",
+  "level": "N5",
+  "title": "わたしの一日",
+  "source": "Bài mẫu theo file yêu cầu sửa lỗi do người dùng cung cấp",
+  "text": "わたしは毎朝六時に起きます。パンを食べます。それから学校へ行きます。",
+  "translation_en": "I get up at six every morning. I eat bread. Then I go to school.",
+  "translation_vi": "Mỗi sáng tôi thức dậy lúc sáu giờ. Tôi ăn bánh mì. Sau đó tôi đi học.",
+  "questions": [
+    {"q": "何時に起きますか。", "choices": ["五時", "六時", "七時", "八時"], "answer": 1, "explain": "文に「六時に起きます」とあります。"}
+  ],
+  "cloze": {
+    "text": "わたしは毎朝六時 {1} 起きます。パン {2} 食べます。それから学校 {3} 行きます。",
+    "bank": ["に", "を", "へ", "で"],
+    "answers": {"1": ["に"], "2": ["を"], "3": ["へ", "に"]}
+  }
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "sha256": "f1a62b12463e4c6db41f383be9f51b09910786e2d022aa9c2ed5ec392bcfd7a1",
+    "filename": "HONSATSU SC II- IN.pdf",
+    "note": "Chapter boundaries checked against the supplied scan and its table of contents; not applied to other file versions.",
+    "chapters": [
+      {
+        "lesson": "26",
+        "start": 20,
+        "end": 27
+      },
+      {
+        "lesson": "27",
+        "start": 28,
+        "end": 35
+      },
+      {
+        "lesson": "28",
+        "start": 36,
+        "end": 43
+      },
+      {
+        "lesson": "29",
+        "start": 44,
+        "end": 51
+      },
+      {
+        "lesson": "30",
+        "start": 52,
+        "end": 61
+      },
+      {
+        "lesson": "31",
+        "start": 62,
+        "end": 69
+      },
+      {
+        "lesson": "32",
+        "start": 70,
+        "end": 77
+      },
+      {
+        "lesson": "33",
+        "start": 78,
+        "end": 85
+      },
+      {
+        "lesson": "34",
+        "start": 86,
+        "end": 93
+      },
+      {
+        "lesson": "35",
+        "start": 94,
+        "end": 105
+      },
+      {
+        "lesson": "36",
+        "start": 106,
+        "end": 113
+      },
+      {
+        "lesson": "37",
+        "start": 114,
+        "end": 121
+      },
+      {
+        "lesson": "38",
+        "start": 122,
+        "end": 129
+      },
+      {
+        "lesson": "39",
+        "start": 130,
+        "end": 137
+      },
+      {
+        "lesson": "40",
+        "start": 138,
+        "end": 147
+      },
+      {
+        "lesson": "41",
+        "start": 148,
+        "end": 155
+      },
+      {
+        "lesson": "42",
+        "start": 156,
+        "end": 163
+      },
+      {
+        "lesson": "43",
+        "start": 164,
+        "end": 171
+      },
+      {
+        "lesson": "44",
+        "start": 172,
+        "end": 179
+      },
+      {
+        "lesson": "45",
+        "start": 180,
+        "end": 189
+      },
+      {
+        "lesson": "46",
+        "start": 190,
+        "end": 197
+      },
+      {
+        "lesson": "47",
+        "start": 198,
+        "end": 205
+      },
+      {
+        "lesson": "48",
+        "start": 206,
+        "end": 213
+      },
+      {
+        "lesson": "49",
+        "start": 214,
+        "end": 221
+      },
+      {
+        "lesson": "50",
+        "start": 222,
+        "end": 229
+      }
+    ]
+  },
+  {
+    "sha256": "ce1c2ff3a65173553a0011a5dde461368a36d243e7440042249f863cd06116d4",
+    "filename": "Minna no Nihongo Sơ Cấp 2 (giải thích ngữ pháp tiếng Việt).pdf",
+    "note": "Chapter boundaries checked against the supplied scan and its table of contents; not applied to other file versions.",
+    "chapters": [
+      {
+        "lesson": "26",
+        "start": 30,
+        "end": 35
+      },
+      {
+        "lesson": "27",
+        "start": 36,
+        "end": 41
+      },
+      {
+        "lesson": "28",
+        "start": 42,
+        "end": 47
+      },
+      {
+        "lesson": "29",
+        "start": 48,
+        "end": 53
+      },
+      {
+        "lesson": "30",
+        "start": 54,
+        "end": 59
+      },
+      {
+        "lesson": "31",
+        "start": 60,
+        "end": 65
+      },
+      {
+        "lesson": "32",
+        "start": 66,
+        "end": 71
+      },
+      {
+        "lesson": "33",
+        "start": 72,
+        "end": 77
+      },
+      {
+        "lesson": "34",
+        "start": 78,
+        "end": 83
+      },
+      {
+        "lesson": "35",
+        "start": 84,
+        "end": 89
+      },
+      {
+        "lesson": "36",
+        "start": 90,
+        "end": 95
+      },
+      {
+        "lesson": "37",
+        "start": 96,
+        "end": 101
+      },
+      {
+        "lesson": "38",
+        "start": 102,
+        "end": 107
+      },
+      {
+        "lesson": "39",
+        "start": 108,
+        "end": 113
+      },
+      {
+        "lesson": "40",
+        "start": 114,
+        "end": 119
+      },
+      {
+        "lesson": "41",
+        "start": 120,
+        "end": 125
+      },
+      {
+        "lesson": "42",
+        "start": 126,
+        "end": 131
+      },
+      {
+        "lesson": "43",
+        "start": 132,
+        "end": 137
+      },
+      {
+        "lesson": "44",
+        "start": 138,
+        "end": 143
+      },
+      {
+        "lesson": "45",
+        "start": 144,
+        "end": 149
+      },
+      {
+        "lesson": "46",
+        "start": 150,
+        "end": 155
+      },
+      {
+        "lesson": "47",
+        "start": 156,
+        "end": 161
+      },
+      {
+        "lesson": "48",
+        "start": 162,
+        "end": 167
+      },
+      {
+        "lesson": "49",
+        "start": 168,
+        "end": 173
+      },
+      {
+        "lesson": "50",
+        "start": 174,
+        "end": 179
+      }
+    ]
+  }
+]

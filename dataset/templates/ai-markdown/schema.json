@@ -1,0 +1,198 @@
+{
+  "$defs": {
+    "Entry": {
+      "additionalProperties": false,
+      "properties": {
+        "display_title": {
+          "default": "",
+          "maxLength": 200,
+          "title": "Display Title",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "vocab",
+            "grammar"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "lesson": {
+          "maximum": 50,
+          "minimum": 1,
+          "title": "Lesson",
+          "type": "integer"
+        },
+        "japanese": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Japanese",
+          "type": "string"
+        },
+        "reading": {
+          "default": "",
+          "maxLength": 500,
+          "title": "Reading",
+          "type": "string"
+        },
+        "english": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "English",
+          "type": "string"
+        },
+        "vietnamese": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Vietnamese",
+          "type": "string"
+        },
+        "formation": {
+          "default": "",
+          "maxLength": 4000,
+          "title": "Formation",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "maxLength": 4000,
+          "title": "Notes",
+          "type": "string"
+        },
+        "example_ja": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Example Ja",
+          "type": "string"
+        },
+        "example_en": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Example En",
+          "type": "string"
+        },
+        "example_vi": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Example Vi",
+          "type": "string"
+        },
+        "page": {
+          "default": "",
+          "maxLength": 80,
+          "title": "Page",
+          "type": "string"
+        },
+        "needs_review": {
+          "default": true,
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "lesson",
+        "japanese",
+        "english",
+        "vietnamese"
+      ],
+      "title": "Entry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "course": {
+      "anyOf": [
+        {
+          "enum": [
+            "minna-1",
+            "minna-2"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Course"
+    },
+    "schema_version": {
+      "const": "linguaforge-md/1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "sent_date": {
+      "format": "date",
+      "title": "Sent Date",
+      "type": "string"
+    },
+    "version": {
+      "maximum": 9999,
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "level": {
+      "enum": [
+        "N5",
+        "N4",
+        "N3",
+        "N2",
+        "N1"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "lessons": {
+      "items": {
+        "type": "integer"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "Lessons",
+      "type": "array"
+    },
+    "source": {
+      "maxLength": 1000,
+      "minLength": 1,
+      "title": "Source",
+      "type": "string"
+    },
+    "images": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 100,
+      "title": "Images",
+      "type": "array"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/Entry"
+      },
+      "maxItems": 500,
+      "minItems": 1,
+      "title": "Items",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "sent_date",
+    "version",
+    "level",
+    "lessons",
+    "source",
+    "items"
+  ],
+  "title": "Batch",
+  "type": "object"
+}

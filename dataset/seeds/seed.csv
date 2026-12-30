@@ -1,0 +1,61 @@
+type,japanese,reading,english,example_ja,example_en,level,tags,onyomi,kunyomi,han_viet,strokes,radical
+vocab,水,みず,water,水を飲みます。,I drink water.,N5,food,,,,,
+vocab,食べる,たべる,to eat,パンを食べる。,I eat bread.,N5,verb,,,,,
+vocab,先生,せんせい,teacher,先生は学校にいます。,The teacher is at school.,N5,school,,,,,
+vocab,本,ほん,book,本を読みます。,I read a book.,N5,school,,,,,
+vocab,学校,がっこう,school,学校に行きます。,I go to school.,N5,school,,,,,
+vocab,学生,がくせい,student,私は学生です。,I am a student.,N5,school,,,,,
+vocab,日本,にほん|にっぽん,Japan,日本に行きます。,I go to Japan.,N5,places,,,,,
+vocab,人,ひと,person,あの人は先生です。,That person is a teacher.,N5,people,,,,,
+vocab,友達,ともだち,friend,友達と話します。,I talk with a friend.,N5,people,,,,,
+vocab,家族,かぞく,family,家族は元気です。,My family is well.,N5,people,,,,,
+vocab,猫,ねこ,cat,猫がいます。,There is a cat.,N5,animals,,,,,
+vocab,犬,いぬ,dog,犬は小さいです。,The dog is small.,N5,animals,,,,,
+vocab,大きい,おおきい,big,大きい家があります。,There is a big house.,N5,adjective,,,,,
+vocab,小さい,ちいさい,small,小さい猫がいます。,There is a small cat.,N5,adjective,,,,,
+vocab,新しい,あたらしい,new,新しい本を読みます。,I read a new book.,N5,adjective,,,,,
+vocab,古い,ふるい,old,これは古い本です。,This is an old book.,N5,adjective,,,,,
+vocab,高い,たかい,tall,あの山は高いです。,That mountain is tall.,N5,adjective,,,,,
+vocab,安い,やすい,inexpensive,このパンは安いです。,This bread is inexpensive.,N5,adjective,,,,,
+vocab,行く,いく,to go,毎日学校に行く。,I go to school every day.,N5,verb,,,,,
+vocab,来る,くる,to come,友達が来る。,A friend is coming.,N5,verb,,,,,
+vocab,見る,みる,to see,映画を見る。,I watch a movie.,N5,verb,,,,,
+vocab,飲む,のむ,to drink,水を飲む。,I drink water.,N5,verb,,,,,
+vocab,読む,よむ,to read,本を読む。,I read a book.,N5,verb,,,,,
+vocab,書く,かく,to write,名前を書く。,I write a name.,N5,verb,,,,,
+vocab,聞く,きく,to listen,音楽を聞く。,I listen to music.,N5,verb,,,,,
+vocab,話す,はなす,to speak,日本語を話す。,I speak Japanese.,N5,verb,,,,,
+vocab,朝,あさ,morning,朝に水を飲みます。,I drink water in the morning.,N5,time,,,,,
+vocab,夜,よる,night,夜に本を読みます。,I read a book at night.,N5,time,,,,,
+vocab,今日,きょう,today,今日は月曜日です。,Today is Monday.,N5,time,,,,,
+vocab,明日,あした,tomorrow,明日は学校に行きます。,I will go to school tomorrow.,N5,time,,,,,
+vocab,昨日,きのう,yesterday,昨日は休みでした。,Yesterday was a day off.,N5,time,,,,,
+vocab,毎日,まいにち,every day,毎日本を読みます。,I read a book every day.,N5,time,,,,,
+vocab,駅,えき,station,駅は近いです。,The station is nearby.,N5,places,,,,,
+vocab,電車,でんしゃ,train,電車で行きます。,I go by train.,N5,travel,,,,,
+vocab,図書館,としょかん,library,図書館で勉強します。,I study at the library.,N5,places,,,,,
+vocab,パン,パン,bread,パンを食べます。,I eat bread.,N5,food,,,,,
+vocab,ご飯,ごはん,rice,ご飯を食べます。,I eat rice.,N5,food,,,,,
+vocab,お茶,おちゃ,tea,お茶を飲みます。,I drink tea.,N5,food,,,,,
+vocab,コーヒー,コーヒー,coffee,毎朝コーヒーを飲みます。,I drink coffee every morning.,N5,food,,,,,
+vocab,名前,なまえ,name,名前を書いてください。,Please write your name.,N5,people,,,,,
+kanji,山,サン|やま,mountain,山は高いです。,The mountain is tall.,N5,nature,サン,やま,sơn,3,山
+kanji,川,セン|かわ,river,川は長いです。,The river is long.,N5,nature,セン,かわ,xuyên,3,川
+kanji,火,カ|ひ,fire,火は熱いです。,Fire is hot.,N5,nature,カ,ひ,hỏa,4,火
+kanji,水,スイ|みず,water,水を飲みます。,I drink water.,N5,nature,スイ,みず,thủy,4,水
+kanji,木,モク|ボク|き,tree,木があります。,There is a tree.,N5,nature,モク・ボク,き,mộc,4,木
+kanji,日,ニチ|ジツ|ひ,day,今日はいい日です。,Today is a good day.,N5,time,ニチ・ジツ,ひ,nhật,4,日
+kanji,月,ゲツ|ガツ|つき,moon,月は明るいです。,The moon is bright.,N5,nature,ゲツ・ガツ,つき,nguyệt,4,月
+kanji,人,ジン|ニン|ひと,person,人がいます。,There is a person.,N5,people,ジン・ニン,ひと,nhân,2,人
+kanji,一,イチ|ひと,one,一つください。,One please.,N5,numbers,イチ,ひと,một,1,一
+kanji,二,ニ|ふた,two,二つください。,Two please.,N5,numbers,ニ,ふた,nhị,2,二
+kanji,三,サン|み,three,三つください。,Three please.,N5,numbers,サン,み,tam,3,一
+kanji,五,ゴ|いつ,five,五つください。,Five please.,N5,numbers,ゴ,いつ,ngũ,4,二
+grammar,〜てください,てください,please do,名前を書いてください。,Please write your name.,N5,request,,,,,
+grammar,〜です,です,to be,私は学生です。,I am a student.,N5,basics,,,,,
+grammar,〜ません,ません,do not,肉を食べません。,I do not eat meat.,N5,negative,,,,,
+grammar,〜ました,ました,did (polite past),昨日映画を見ました。,I watched a movie yesterday.,N5,past,,,,,
+grammar,〜に,に,to (destination),学校に行きます。,I go to school.,N5,particles,,,,,
+grammar,〜で,で,at (action location),図書館で勉強します。,I study at the library.,N5,particles,,,,,
+grammar,〜の,の,possession,これは私の本です。,This is my book.,N5,particles,,,,,
+grammar,〜と,と,with,友達と行きます。,I go with a friend.,N5,particles,,,,,

@@ -1,0 +1,19 @@
+import {ArrowUpRight, CalendarDays, Clock3, Target, TrendingUp} from 'lucide-react'
+import type {Stats} from './api'
+
+export function Activity({stats,compact=false}:{stats:Stats;compact?:boolean}) {
+  const data=compact?stats.activity.slice(-7):stats.activity
+  const max=Math.max(...data.map(d=>d.count),5)
+  return <div className={`activity-chart ${compact?'compact':''}`} aria-label="Daily study activity">{data.map(day=><div className="activity-day" key={day.date} title={`${day.date}: ${day.count} reviews`}><span className="bar-count">{day.count||''}</span><div className="bar-space"><span style={{height:`${Math.max(day.count/max*100,3)}%`}} className={day.count?'has-activity':''}/></div><span className="small">{compact?new Date(day.date+'T12:00:00').toLocaleDateString('en',{weekday:'narrow'}):Number(day.date.slice(-2))}</span></div>)}</div>
+}
+
+export default function Progress({stats}:{stats:Stats}) {
+  return <><div className="page-heading"><div><span className="eyebrow">SMALL STEPS, REAL PROGRESS</span><h1>Look how far you’ve come.</h1><p>Your last 30 days, one practice at a time.</p></div><span className="tag"><CalendarDays size={14}/> Last 30 days · UTC</span></div>
+    <div className="metric-grid">{[[Target,stats.accuracy===null?'—':`${stats.accuracy}%`,'Exercise accuracy'],[TrendingUp,stats.reviews,'Answers recorded'],[Clock3,`${stats.minutes}m`,'Time in practice'],[CalendarDays,stats.streak,'Day streak']].map(([Icon,value,label])=>{const I=Icon as typeof Target;return <div className="panel metric" key={String(label)}><I size={19}/><strong>{String(value)}</strong><span>{String(label)}</span></div>})}</div>
+    <section className="panel chart-panel"><div className="section-heading"><h2>A habit taking shape</h2><span className="small muted">{stats.activity.filter(d=>d.count>0).length} active days</span></div><Activity stats={stats}/><p className="small muted">Answers recorded each day. Flashcard self-ratings are excluded from exercise accuracy.</p></section>
+    <div className="two-column"><section className="panel"><div className="section-heading"><h2>A little more attention</h2><ArrowUpRight size={20}/></div>{stats.weak_items.length?stats.weak_items.map(i=><div className="weak-row" key={i.id}><div><strong className="japanese" lang="ja">{i.japanese}</strong><span className="small muted">{i.english}</span></div><div><strong>{i.accuracy}%</strong><span className="small muted">{i.attempts} attempts</span></div></div>):<div className="empty"><Target size={26}/><p>Complete some exercises to discover what needs more practice.</p></div>}</section>
+    <section className="panel"><h2>Progress by topic</h2>{stats.topics.length?stats.topics.map(t=><div className="topic-row" key={t.topic}><div className="row between"><span>{t.topic||'General'}</span><strong>{t.accuracy}%</strong></div><div className="progress-track"><span style={{width:`${t.accuracy}%`}}/></div></div>):<p className="muted empty">Your topic insights will appear as you practice.</p>}
+      <h3>Your collection</h3>{Object.entries(stats.by_type).map(([type,total])=><div key={type} className="row between collection-row"><span>{type==='vocab'?'Vocabulary':type==='kanji'?'Kanji':'Grammar'}</span><strong>{total} items</strong></div>)}<p className="small muted">{stats.studied} of {stats.total} items studied in at least one direction.</p></section></div>
+    <section className="panel exam-history"><h2>Assessment history</h2>{stats.exams.length?<div className="table-wrap"><table><thead><tr><th>Assessment</th><th>Date</th><th>Score</th></tr></thead><tbody>{stats.exams.map(e=><tr key={e.id}><td>{e.mode==='placement'?'Placement check':'Mock test'}</td><td>{new Date(e.created_at).toLocaleDateString()}</td><td><strong>{e.score}/{e.total}</strong></td></tr>)}</tbody></table></div>:<p className="muted">Take a placement check from Today to record your starting point.</p>}</section>
+  </>
+}
