@@ -11,7 +11,7 @@ Ngày cập nhật: 30/12/2026. Trạng thái dùng: Mới nhận, Cần thông 
 | LF-005 | Bỏ romaji chen câu và nguồn kỹ thuật trong phần học | Hoàn tất | Giữ câu Nhật và bản dịch Việt riêng |
 | LF-006 | Giao diện toàn bộ tiếng Anh, giữ phần dịch Việt | Hoàn tất | Build, 60 backend + 3 unit + 24 E2E qua ở bản gần nhất |
 | LF-007 | Báo cáo đầy đủ và thư mục personal tiếp nhận yêu cầu | Hoàn tất | Báo cáo, vai trò, mẫu, inbox và snapshot số liệu |
-| LF-008 | Đưa mã nguồn và hồ sơ lên GitHub LinguaForge | Đang làm | Repository honhatmih2806/LinguaForge; kiểm tra file trước khi commit/push |
+| LF-008 | Đưa mã nguồn và hồ sơ lên GitHub LinguaForge | Hoàn tất | Đã push nhánh main vào honhatmih2806/LinguaForge; commit đầu bccb0a1. Không đưa database, khóa API hoặc kho sách/audio cá nhân lên Git |
 
 ## Hạng mục có thể lên kế hoạch
 
